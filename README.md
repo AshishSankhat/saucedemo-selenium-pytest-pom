@@ -1,5 +1,6 @@
 @"
 # SauceDemo Test Automation Framework
+![SauceDemo Selenium CI](https://github.com/AshishSankhat/saucedemo-selenium-pytest-pom/actions/workflows/tests.yml/badge.svg)
 
 End-to-end UI test automation suite for [SauceDemo](https://www.saucedemo.com/) built with **Python**, **Selenium WebDriver**, and **Pytest** using the **Page Object Model (POM)**.
 
